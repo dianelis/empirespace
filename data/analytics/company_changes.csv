@@ -6367,3 +6367,29 @@ snapshot_date,company_name,previous_jobs,current_jobs,new_jobs_count,removed_job
 2026-12-31,RCM Engineering,1,0,0,1,-1
 2026-12-31,Saab Group,13,10,0,3,-3
 2026-12-31,Vishay Americas,4,0,0,4,-4
+2027-01-01,Addison Precision Manufacturing,1,1,0,0,0
+2027-01-01,Applied Visions,3,3,0,0,0
+2027-01-01,ASR International,49,50,1,0,1
+2027-01-01,Bluefors Inc.,20,20,0,0,0
+2027-01-01,Boeing,30,31,2,1,1
+2027-01-01,Bren-Tronics,30,31,2,1,1
+2027-01-01,C3AI,3,3,0,0,0
+2027-01-01,Crover,5,5,0,0,0
+2027-01-01,echo3D,2,2,0,0,0
+2027-01-01,Edwards Vacuum,2,2,0,0,0
+2027-01-01,ENSCO Avionics,42,42,0,0,0
+2027-01-01,Flexim Americas,13,13,1,1,0
+2027-01-01,General Dynamics,1,1,0,0,0
+2027-01-01,GI Aerospace,22,22,0,0,0
+2027-01-01,Huntington Ingalls Industries,17,17,1,1,0
+2027-01-01,iRocket,29,29,0,0,0
+2027-01-01,L3Harris,63,64,43,42,1
+2027-01-01,Leidos,0,62,62,0,62
+2027-01-01,Lockheed Martin,1,1,0,0,0
+2027-01-01,Lourdes Industries,11,11,0,0,0
+2027-01-01,Magellan Aerospace,10,10,4,4,0
+2027-01-01,Mini Circuits Brooklyn,40,40,0,0,0
+2027-01-01,North Atlantic Industries,13,13,0,0,0
+2027-01-01,RCM Engineering,0,1,1,0,1
+2027-01-01,Saab Group,10,13,3,0,3
+2027-01-01,Vishay Americas,0,4,4,0,4
